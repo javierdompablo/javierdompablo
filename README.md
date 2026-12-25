@@ -16,6 +16,8 @@ My focus is on the infrastructure behind AI systems: platform architecture, agen
 
 ## Technology I work with
 
+![kagent](https://img.shields.io/badge/kagent-182635?style=flat-square) ![Agent Substrate](https://img.shields.io/badge/Agent%20Substrate-182635?style=flat-square) ![Agent Gateway](https://img.shields.io/badge/Agent%20Gateway-182635?style=flat-square)
+
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-182635?style=flat-square&logo=kubernetes&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-182635?style=flat-square&logo=googlecloud&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-182635?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-182635?style=flat-square&logo=terraform&logoColor=white) ![Go](https://img.shields.io/badge/Go-182635?style=flat-square&logo=go&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-182635?style=flat-square&logo=dotnet&logoColor=white)
 
 ## How I approach engineering
