@@ -1,39 +1,34 @@
-<h2>Hi, I'm Javier Dompablo! </h2>
+# Javier Dompablo
 
-<p><em>
-Platform & Security Engineer focused on building secure platforms, reliable systems, and smoother paths for the teams using them.
-</em></p>
+**AI Platform & Security Engineer | Architecture & Technical Strategy**
 
-[![GitHub javierdompablo](https://img.shields.io/github/followers/javierdompablo?label=follow&style=social)](https://github.com/javierdompablo)
+I work at the intersection of artificial intelligence, platform engineering and product security, turning complex technical challenges into secure, scalable systems.
 
-### 🚀 A little more about me...
+My background spans around 15 years in technology, including platforms serving millions of users, cloud-native architecture and cross-team technical initiatives. Today, I'm applying that experience to the next generation of AI platforms and agentic systems.
 
-```yaml
-name: Javier Dompablo
-role: Platform & Security Engineer
-mission:
-  - Make the safe path the easy path
-  - Build systems that feel calm and reliable
-  - Reduce friction with good automation and guardrails
-focus:
-  - Platform engineering
-  - Security by design
-  - Operational clarity
-  - Developer enablement
-tech:
-  - AWS
-  - Azure
-  - GCP
-  - Kubernetes
-  - Terraform
-  - Docker
-  - Linux
-  - GitHub Actions
-currently:
-  - Improving platforms
-  - Sharing more work on GitHub
-  - Chasing fewer surprises in production
-```
+I approach engineering with an entrepreneurial mindset: identify meaningful problems, challenge assumptions, build solutions and turn ideas into measurable value.
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I enjoy connecting with people who care about building better systems</b>, so if you want to say hi, talk platform, or swap ideas about security and reliability, I'm always happy to connect.</em>
+## What I'm working on
 
+- **AI Platform Engineering** — foundations for building, deploying and operating AI-powered systems.
+- **Agentic AI & MCP** — agent runtimes, tool integration, orchestration and access control.
+- **AI & Product Security** — security by design, governance and automated guardrails.
+- **Cloud-native Architecture** — distributed systems, Kubernetes, resilience and developer enablement.
+- **Technical Strategy** — architectural decisions, engineering standards and cross-team alignment.
+
+## Engineering principles
+
+- Make the secure path the easy path.
+- Design for scale, resilience and simplicity.
+- Solve the problem before choosing the technology.
+- Build with ownership, curiosity and an entrepreneurial mindset.
+
+## Beyond engineering
+
+I'm a private pilot with a lifelong interest in aviation.
+
+*When I'm not working in the cloud, you'll probably find me flying above it.*
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/javierdompablo/)
